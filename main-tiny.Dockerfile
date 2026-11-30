@@ -1,4 +1,4 @@
-FROM ubuntu:22.04 AS install-whisper
+FROM ubuntu:22.04@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb AS install-whisper
 ENV DEBIAN_FRONTEND=noninteractive
 # whisper install dependencies
 RUN apt-get update && apt-get install -y --no-install-recommends \
@@ -18,7 +18,7 @@ RUN sh ./download-ggml-model.sh tiny.en
 # Abwandlung: mehrsprachiges Modell, damit deutsche Untertitel funktionieren
 RUN sh ./download-ggml-model.sh small
 
-FROM node:22-bookworm-slim AS base
+FROM node:22-bookworm-slim@sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb AS base
 ENV DEBIAN_FRONTEND=noninteractive
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends \
