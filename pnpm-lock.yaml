@@ -37,7 +37,7 @@ importers:
         version: 4.0.547(postcss@8.5.30)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3)
       '@remotion/google-fonts':
         specifier: ^4.0.545
-        version: 4.0.545(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 4.0.547(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@remotion/install-whisper-cpp':
         specifier: ^4.0.545
         version: 4.0.545
@@ -1430,8 +1430,8 @@ packages:
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
 
-  '@remotion/google-fonts@4.0.545':
-    resolution: {integrity: sha512-6Mr929E+ydjbqWVY2+3H6/V6D6uYhl3bQNLMif35INozGT2YXtHmFc5D4kWIE3RwQrP29WH10VGTq2bt4890/w==}
+  '@remotion/google-fonts@4.0.547':
+    resolution: {integrity: sha512-G4GDg2903D8H270dFWKRnGVNaM3nXH3MxH9aKcZnY89kQN9xTWicIdFBjXCp84ishhzuXtd9VP1pqmw1/Q1S+A==}
 
   '@remotion/install-whisper-cpp@4.0.545':
     resolution: {integrity: sha512-TsMQB8qVoGOg16yJlZIgEZBXfz+lTxOux1WtFVYsBhQDHpSFeiEViuYy3G0Rdz9F8fx3iRjbSdCKKcrnjMrelg==}
@@ -5446,13 +5446,13 @@ snapshots:
       '@remotion/timeline-utils': 4.0.547(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@rspack/core': 2.3.0
       '@rspack/plugin-react-refresh': 2.0.2(@rspack/core@2.3.0)(react-refresh@0.18.0)
-      css-loader: 7.1.4(@rspack/core@2.3.0)(webpack@5.105.0(postcss@8.5.30))
+      css-loader: 7.1.4(@rspack/core@2.3.0)(webpack@5.105.0(esbuild@0.28.1)(postcss@8.5.30))
       esbuild: 0.28.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       react-refresh: 0.18.0
       remotion: 4.0.547(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      style-loader: 4.0.0(webpack@5.105.0(postcss@8.5.30))
+      style-loader: 4.0.0(webpack@5.105.0(esbuild@0.28.1)(postcss@8.5.30))
       webpack: 5.105.0(esbuild@0.28.1)(postcss@8.5.30)
     transitivePeerDependencies:
       - '@minify-html/node'
@@ -5596,9 +5596,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@remotion/google-fonts@4.0.545(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@remotion/google-fonts@4.0.547(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      remotion: 4.0.545(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      remotion: 4.0.547(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     transitivePeerDependencies:
       - react
       - react-dom
@@ -6748,7 +6748,7 @@ snapshots:
       shebang-command: 2.0.0
       which: 2.0.2
 
-  css-loader@7.1.4(@rspack/core@2.3.0)(webpack@5.105.0(postcss@8.5.30)):
+  css-loader@7.1.4(@rspack/core@2.3.0)(webpack@5.105.0(esbuild@0.28.1)(postcss@8.5.30)):
     dependencies:
       icss-utils: 5.1.0(postcss@8.5.30)
       postcss: 8.5.30
@@ -8341,7 +8341,7 @@ snapshots:
 
   strip-json-comments@3.1.1: {}
 
-  style-loader@4.0.0(webpack@5.105.0(postcss@8.5.30)):
+  style-loader@4.0.0(webpack@5.105.0(esbuild@0.28.1)(postcss@8.5.30)):
     dependencies:
       webpack: 5.105.0(esbuild@0.28.1)(postcss@8.5.30)
 
