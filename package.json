@@ -80,7 +80,7 @@
     "zod-to-json-schema": "^3.25.2"
   },
   "devDependencies": {
-    "@remotion/eslint-config-flat": "4.0.545",
+    "@remotion/eslint-config-flat": "4.0.547",
     "@types/content-type": "1.1.9",
     "@types/express": "4.17.25",
     "@types/fluent-ffmpeg": "2.1.28",
