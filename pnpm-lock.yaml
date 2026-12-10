@@ -106,8 +106,8 @@ importers:
         version: 3.25.2(zod@4.6.7)
     devDependencies:
       '@remotion/eslint-config-flat':
-        specifier: 4.0.547
-        version: 4.0.547(eslint@9.39.5(jiti@1.21.7))
+        specifier: 4.0.549
+        version: 4.0.549(eslint@9.39.5(jiti@1.21.7))
       '@types/content-type':
         specifier: 1.1.9
         version: 1.1.9
@@ -1428,8 +1428,8 @@ packages:
   '@remotion/elevenlabs@4.0.547':
     resolution: {integrity: sha512-+V8QmazjpO0oRmx9DnJ/sgbn84+SnZ9a7ZNjoLNJAHOyof3zjAEnIY4MfHpR5UxkxpAvYvflD8z/WehRdXSDMA==}
 
-  '@remotion/eslint-config-flat@4.0.547':
-    resolution: {integrity: sha512-BLzL4U7mYqM3r1oZhq3BSXkZpId+zu/o82xTYU29rgH4dB9FHdhn7ovF5u8y+NrhFopvHkw74K4fOKCKzS5KQQ==}
+  '@remotion/eslint-config-flat@4.0.549':
+    resolution: {integrity: sha512-80sIwN3X4yhmtz5x2sz2WtUN2HL/Qn3XcOOJvFZdcWKmahXSphP2sPsgnHwhrSdU+XST7Iud3Yl/6t8/1Rvfqw==}
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
 
@@ -2895,6 +2895,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   global-agent@3.0.0:
     resolution: {integrity: sha512-PT6XReJ+D07JvGoxQMkT6qji/jVNfX/h364XHZOWeRzy64sSFr+xJ5OX7LI3b4MPQzdL4H8Y8M0xzPpsVMwA8Q==}
@@ -5600,7 +5601,7 @@ snapshots:
       '@remotion/captions': 4.0.547
       zod: 4.6.7
 
-  '@remotion/eslint-config-flat@4.0.547(eslint@9.39.5(jiti@1.21.7))':
+  '@remotion/eslint-config-flat@4.0.549(eslint@9.39.5(jiti@1.21.7))':
     dependencies:
       eslint: 9.39.5(jiti@1.21.7)
       eslint-plugin-react-hooks: 7.1.1(eslint@9.39.5(jiti@1.21.7))
