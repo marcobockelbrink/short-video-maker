@@ -1,4 +1,4 @@
-FROM ubuntu:22.04 AS install-whisper
+FROM ubuntu:22.04@sha256:f8094bc50f643efc04935a4bc01e4050c7e117cfaefc6653c8215aa876f7762f AS install-whisper
 ENV DEBIAN_FRONTEND=noninteractive
 # whisper install dependencies
 RUN apt-get update && apt-get install -y --no-install-recommends \
@@ -16,7 +16,7 @@ RUN make
 WORKDIR /whisper/models
 RUN sh ./download-ggml-model.sh base.en
 
-FROM node:22-bookworm-slim AS base
+FROM node:22-bookworm-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e AS base
 ENV DEBIAN_FRONTEND=noninteractive
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends \
